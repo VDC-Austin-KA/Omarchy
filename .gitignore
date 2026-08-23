@@ -1,0 +1,12 @@
+# Downloaded install media and verification artifacts.
+# The ISO is 5.84 GiB - never commit it.
+*.iso
+*.iso.sig
+*.asc
+omarchy-signing-key.asc
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
